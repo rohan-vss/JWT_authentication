@@ -1,0 +1,20 @@
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Django database
+db.sqlite3
+
+# VS Code
+.vscode/
+
+# Pytest cache
+.pytest_cache/
